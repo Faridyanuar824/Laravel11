@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html>
-
+@extends('layouts.master')
 <head>
     <title>Detail Pegawai</title>
 </head>

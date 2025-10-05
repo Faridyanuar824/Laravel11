@@ -1,4 +1,5 @@
 <h2>Edit Data Pegawai</h2>
+@extends('layouts.master')
 <form action="{{ route('employees.update', $employee->id) }}" method="POST">
     @csrf
     @method('PUT')
@@ -45,3 +46,4 @@
         </tr>
     </table>
 </form>
+

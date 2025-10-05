@@ -8,19 +8,22 @@
 </head>
 
 <body>
+    @extends('layouts.master')
+    @section('title', 'Daftar Pegawai')
+    @section('content')
     <div class="container mt-5">
         <h1 class="mb-4">Daftar Pegawai</h1>
         <table border="1" cellpadding="5" cellspacing="0">
             <thead>
                 <tr>
-                    <th>Nama lengkap</th>
+                    <th>Nama Lengkap</th>
                     <th>Email</th>
-                    <th>Nomor telepon</th>
+                    <th>Nomor Telepon</th>
                     <th>Tanggal Lahir</th>
                     <th>Alamat</th>
                     <th>Tanggal Masuk</th>
                     <th>Status</th>
-                    <th>aksi</th>
+                    <th>Aksi</th>
                 </tr>
             </thead>
             <tbody>
@@ -28,6 +31,7 @@
                 <tr>
                     <td>{{ $employee->nama_lengkap }}</td>
                     <td>{{ $employee->email }}</td>
+                    TEKIK INFORMATIKA – PENS 44
                     <td>{{ $employee->nomor_telepon }}</td>
                     <td>{{ $employee->tanggal_lahir }}</td>
                     <td>{{ $employee->alamat }}</td>
@@ -45,10 +49,11 @@
                 </tr>
                 @endforeach
             </tbody>
-
         </table>
     </div>
+    @endsection
+    </table>
+    </div>
 </body>
+
 </html>
-
-
